@@ -20,3 +20,5 @@ Bu proje, kullanıcının girdiği vize ve final notlarına göre ağırlıklı 
       Ortalamaya göre harf notu aralığını belirle (Örn: 40-59 CC, 60-79 BB, 80-100 AA).
       Ekrana "Geçti" ve harf notunu yazdır.
 6. BİTİR
+```
+![Akış Şeması](flowchart.drawio.png)
