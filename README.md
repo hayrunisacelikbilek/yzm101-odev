@@ -17,7 +17,7 @@ Bu proje, kullanıcının girdiği vize ve final notlarına göre ağırlıklı 
 4. EĞER Ortalama < 40 İSE:
       Ekrana "Kaldı" yazdır.
 5. DEĞİLSE (Ortalama >= 40):
-      Ortalamaya göre harf notu aralığını belirle (Örn: 40-59 CC, 60-79 BB, 80-100 AA).
+      Ortalamaya göre harf notu aralığını belirle.
       Ekrana "Geçti" ve harf notunu yazdır.
 6. BİTİR
 ```
