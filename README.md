@@ -7,7 +7,7 @@
 ---
 
 ## Proje Açıklaması
-Bu proje, kullanıcının girdiği vize ve final notlarına göre ağırlıklı ortalamayı hesaplayan, ortalama 40'ın altındaysa "Kaldı" uyarısı veren, 40 ve üzerindeyse harf notu aralığını belirleyen algoritmanın tasarımını ve dokümantasyonunu içerir.
+Bu proje, kullanıcının girdiği vize ve final notlarına göre ağırlıklı ortalamayı hesaplayan, ortalama 40'ın altındaysa "Kaldı" uyarısı veren, 40 ve üzerindeyse harf notu aralığını belirleyen algoritmanın tasarımını ve dokümantasyonunu içerir. 
 
 ## Sözde Kod (Pseudocode)
 ```text
