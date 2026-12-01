@@ -22,3 +22,10 @@ Bu proje, kullanıcının girdiği vize ve final notlarına göre ağırlıklı 
 6. BİTİR
 ```
 ![Akış Şeması](flowchart.drawio.png)
+
+## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
+* **Akış Şeması Aracı:** draw.io
+* **Kısa Değerlendirme:** Bu ödevi tamamlarken algoritmadaki karar yapısını standart akış şeması sembolleriyle doğru şekilde ifade etmeye ve GitHub üzerinde Markdown dokümantasyonunu düzenlemeye odaklandım.
+
+## 5. GitHub Depo Bağlantısı
+https://github.com/hayrunisacelikbilek/yzm101-odev
